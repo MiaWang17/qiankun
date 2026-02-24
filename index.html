@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qiankun 主应用</title>
+</head>
+<body>
+    <div id="app">
+      <div class="layout">
+        <header class="topbar">
+          <div class="brand">
+            <div class="brand-title">Qiankun 主应用</div>
+            <div class="brand-sub">主应用端口: 7100</div>
+          </div>
+          <nav class="nav">
+            <a href="#/vue" data-route="#/vue">Vue 子应用</a>
+            <a href="#/vue-webpack" data-route="#/vue-webpack">Vue(webpack) 子应用</a>
+            <a href="#/react" data-route="#/react">React 子应用</a>
+            <a href="#/vue-cli-webpack" data-route="#/vue-cli-webpack">Vue(cli-webpack) 子应用</a>
+          </nav>
+        </header>
+        <main class="main">
+          <div class="card">
+            <div class="card-hd">
+              <div class="card-title">子应用容器</div>
+              <div class="status" id="status"></div>
+            </div>
+            <div class="card-bd">
+              <div class="hint">
+                通过 hash 路由切换：<code>#/vue</code> / <code>#/vue-webpack</code> / <code>#/react</code>。<br />
+                子应用必须提供 <code>bootstrap/mount/unmount</code> 并开启 CORS（见 README）。
+              </div>
+              <div id="subapp-container" class="subapp-container"></div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
